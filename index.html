@@ -1,0 +1,644 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fornō Pizza | Wood-Fired & Crafted with Soul</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="loading">
+    <div id="loader">
+      <div class="loader-content">
+        <span class="loader-text">Fornō</span>
+        <div class="loader-bar"></div>
+      </div>
+    </div>
+
+    <div class="noise-overlay"></div>
+
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-drawer" id="cartDrawer">
+      <div class="cart-header">
+        <h3>Your Order</h3>
+        <button id="closeCart"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="cart-items" id="cartItems">
+        <div class="empty-cart-msg">Your cart is empty.</div>
+      </div>
+      <div class="cart-footer">
+        <div class="cart-total">
+          <span>Total:</span>
+          <span id="cartTotal">$0.00</span>
+        </div>
+        <button class="btn btn-primary btn-block">Checkout</button>
+      </div>
+    </div>
+
+    <nav id="navbar">
+      <div class="container nav-container">
+        <a href="#" class="logo">Fornō.</a>
+
+        <ul class="nav-links">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#specials">Specials</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#story">Story</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#location">Reserve</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <button class="cart-btn" id="cartBtn">
+            <i class="fa-solid fa-bag-shopping"></i>
+            <span class="cart-count" id="cartCount">0</span>
+          </button>
+          <a href="#menu" class="btn btn-sm btn-primary hide-mobile"
+            >Order Now</a
+          >
+          <button class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#hero" class="mobile-link">Home</a>
+      <a href="#specials" class="mobile-link">Specials</a>
+      <a href="#menu" class="mobile-link">Menu</a>
+      <a href="#story" class="mobile-link">Story</a>
+      <a href="#reviews" class="mobile-link">Reviews</a>
+      <a href="#location" class="mobile-link">Reserve</a>
+    </div>
+
+    <header id="hero">
+      <div class="video-container">
+        <video
+          autoplay
+          muted
+          loop
+          playsinline
+          poster="https://images.unsplash.com/photo-1513104890138-7c749659a591?q=80&w=2070&auto=format&fit=crop"
+        >
+          <source
+            src="https://videos.pexels.com/video-files/3195350/3195350-hd_1920_1080_25fps.mp4"
+            type="video/mp4"
+          />
+        </video>
+        <div class="video-overlay"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-badges" data-aos="fade-down" data-aos-delay="200">
+          <span class="badge"
+            ><i class="fa-solid fa-star"></i> 4.9 (2.4k Reviews)</span
+          >
+          <span class="badge"
+            ><i class="fa-solid fa-motorcycle"></i> 30 Min Delivery</span
+          >
+        </div>
+        <h1 class="hero-title" data-aos="fade-up" data-aos-duration="1000">
+          Wood-Fired Pizza.<br />Crafted with Soul.
+        </h1>
+        <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="200">
+          Authentic Napoli-style dough, fermented for 48 hours, topped with San
+          Marzano tomatoes and fior di latte.
+        </p>
+        <div class="hero-buttons" data-aos="fade-up" data-aos-delay="400">
+          <a href="#menu" class="btn btn-primary">Order Online</a>
+          <a href="#location" class="btn btn-outline">Reserve a Table</a>
+        </div>
+      </div>
+
+      <a href="#specials" class="scroll-indicator">
+        <div class="mouse">
+          <div class="wheel"></div>
+        </div>
+      </a>
+    </header>
+
+    <section id="specials" class="section-padding">
+      <div class="container">
+        <div class="section-header text-center" data-aos="fade-up">
+          <span class="eyebrow">Chef's Selection</span>
+          <h2>Today's Specials</h2>
+          <div class="divider mx-auto"></div>
+        </div>
+
+        <div class="grid-3">
+          <div
+            class="card special-card"
+            data-aos="fade-up"
+            data-aos-delay="100"
+          >
+            <div class="card-image">
+              <img
+                src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?q=80&w=1000&auto=format&fit=crop"
+                alt="Pizza Margherita"
+              />
+              <span class="price-tag">$18</span>
+            </div>
+            <div class="card-body">
+              <h3>Truffle & Mushroom</h3>
+              <p>White base, wild mushrooms, truffle oil, thyme, mozzarella.</p>
+              <button
+                class="btn-text add-to-cart"
+                data-name="Truffle & Mushroom"
+                data-price="18"
+              >
+                Add to Cart <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+
+          <div
+            class="card special-card"
+            data-aos="fade-up"
+            data-aos-delay="200"
+          >
+            <div class="card-image">
+              <img
+                src="https://images.unsplash.com/photo-1593560708920-6316e4a6ec32?q=80&w=1000&auto=format&fit=crop"
+                alt="Pizza Pepperoni"
+              />
+              <span class="price-tag">$22</span>
+            </div>
+            <div class="card-body">
+              <h3>Diavola Piccante</h3>
+              <p>
+                San Marzano tomato, spicy salami, chili oil, basil, mozzarella.
+              </p>
+              <button
+                class="btn-text add-to-cart"
+                data-name="Diavola Piccante"
+                data-price="22"
+              >
+                Add to Cart <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+
+          <div
+            class="card special-card"
+            data-aos="fade-up"
+            data-aos-delay="300"
+          >
+            <div class="card-image">
+              <img
+                src="https://images.unsplash.com/photo-1628840042765-356cda07504e?q=80&w=1000&auto=format&fit=crop"
+                alt="Pizza Veggie"
+              />
+              <span class="price-tag">$20</span>
+            </div>
+            <div class="card-body">
+              <h3>Burrata & Pesto</h3>
+              <p>
+                Fresh burrata cheese, homemade basil pesto, cherry tomatoes.
+              </p>
+              <button
+                class="btn-text add-to-cart"
+                data-name="Burrata & Pesto"
+                data-price="20"
+              >
+                Add to Cart <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu" class="section-padding bg-darker">
+      <div class="container">
+        <div class="section-header text-center" data-aos="fade-up">
+          <span class="eyebrow">Discover Taste</span>
+          <h2>Our Menu</h2>
+          <div class="divider mx-auto"></div>
+        </div>
+
+        <div class="menu-filters" data-aos="fade-up">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="classic">Classics</button>
+          <button class="filter-btn" data-filter="spicy">Spicy</button>
+          <button class="filter-btn" data-filter="vegan">Vegan</button>
+          <button class="filter-btn" data-filter="dessert">Desserts</button>
+        </div>
+
+        <div class="menu-grid" id="menuGrid">
+          <div class="menu-item" data-category="classic" data-aos="fade-up">
+            <div class="menu-details">
+              <div class="menu-title-row">
+                <h4>Margherita D.O.P</h4>
+                <span class="dots"></span>
+                <span class="price">$14</span>
+              </div>
+              <p class="menu-desc">
+                San Marzano tomato, fior di latte, basil, olive oil.
+              </p>
+            </div>
+            <button
+              class="add-btn add-to-cart"
+              data-name="Margherita D.O.P"
+              data-price="14"
+            >
+              +
+            </button>
+          </div>
+
+          <div class="menu-item" data-category="classic" data-aos="fade-up">
+            <div class="menu-details">
+              <div class="menu-title-row">
+                <h4>Napoli 1980</h4>
+                <span class="dots"></span>
+                <span class="price">$16</span>
+              </div>
+              <p class="menu-desc">
+                Anchovies, capers, black olives, oregano, garlic.
+              </p>
+            </div>
+            <button
+              class="add-btn add-to-cart"
+              data-name="Napoli 1980"
+              data-price="16"
+            >
+              +
+            </button>
+          </div>
+
+          <div class="menu-item" data-category="spicy" data-aos="fade-up">
+            <div class="menu-details">
+              <div class="menu-title-row">
+                <h4>Nduja & Honey</h4>
+                <span class="dots"></span>
+                <span class="price">$19</span>
+              </div>
+              <p class="menu-desc">
+                Spicy spreadable sausage, hot honey, ricotta.
+              </p>
+            </div>
+            <button
+              class="add-btn add-to-cart"
+              data-name="Nduja & Honey"
+              data-price="19"
+            >
+              +
+            </button>
+          </div>
+
+          <div class="menu-item" data-category="vegan" data-aos="fade-up">
+            <div class="menu-details">
+              <div class="menu-title-row">
+                <h4>Vegan Garden</h4>
+                <span class="badge-diet">V</span>
+                <span class="dots"></span>
+                <span class="price">$17</span>
+              </div>
+              <p class="menu-desc">
+                Roasted zucchini, peppers, eggplant, vegan cheese.
+              </p>
+            </div>
+            <button
+              class="add-btn add-to-cart"
+              data-name="Vegan Garden"
+              data-price="17"
+            >
+              +
+            </button>
+          </div>
+
+          <div class="menu-item" data-category="dessert" data-aos="fade-up">
+            <div class="menu-details">
+              <div class="menu-title-row">
+                <h4>Nutella Pizza</h4>
+                <span class="dots"></span>
+                <span class="price">$12</span>
+              </div>
+              <p class="menu-desc">
+                Folded dough, Nutella, crushed hazelnuts, powdered sugar.
+              </p>
+            </div>
+            <button
+              class="add-btn add-to-cart"
+              data-name="Nutella Pizza"
+              data-price="12"
+            >
+              +
+            </button>
+          </div>
+          <div class="menu-item" data-category="dessert" data-aos="fade-up">
+            <div class="menu-details">
+              <div class="menu-title-row">
+                <h4>Tiramisu</h4>
+                <span class="dots"></span>
+                <span class="price">$9</span>
+              </div>
+              <p class="menu-desc">
+                Classic homemade recipe, espresso, mascarpone.
+              </p>
+            </div>
+            <button
+              class="add-btn add-to-cart"
+              data-name="Tiramisu"
+              data-price="9"
+            >
+              +
+            </button>
+          </div>
+        </div>
+
+        <div class="accordion-container" data-aos="fade-up">
+          <button class="accordion-trigger">
+            Allergens & Nutrition Info <i class="fa-solid fa-chevron-down"></i>
+          </button>
+          <div class="accordion-content">
+            <p>
+              Our dough contains gluten. While we offer gluten-free crusts, they
+              are prepared in the same oven. Please inform your server of any
+              severe allergies. Vegan cheese is nut-based.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="story" class="section-padding">
+      <div class="container">
+        <div class="story-layout">
+          <div class="story-image" data-aos="fade-right">
+            <img
+              src="https://images.unsplash.com/photo-1542574271-7f3b92e6c821?q=80&w=1000&auto=format&fit=crop"
+              alt="Pizza Chef"
+            />
+            <div class="floating-badge">
+              <span>Est.</span>
+              <strong>2012</strong>
+            </div>
+          </div>
+          <div class="story-text" data-aos="fade-left">
+            <span class="eyebrow">The Tradition</span>
+            <h2>48 Hours of Patience</h2>
+            <div class="divider"></div>
+            <p>
+              Great pizza cannot be rushed. At Fornō, we believe in the slow art
+              of fermentation. Our dough rests for a minimum of 48 hours to
+              achieve that perfect light, airy crust with a slight crunch.
+            </p>
+            <p>
+              We import our flour directly from Napoli and source our vegetables
+              from local organic farms.
+            </p>
+
+            <div class="stats-container">
+              <div class="stat-item">
+                <h3 class="counter" data-target="50">0</h3>
+                <span>k+ Pizzas Baked</span>
+              </div>
+              <div class="stat-item">
+                <h3 class="counter" data-target="12">0</h3>
+                <span>Signature Sauces</span>
+              </div>
+              <div class="stat-item">
+                <h3 class="counter" data-target="98">0</h3>
+                <span>% Happy Guests</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="bg-darker">
+      <div class="container-fluid">
+        <div class="gallery-grid">
+          <a
+            href="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?q=80&w=1000"
+            class="glightbox gallery-item"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?q=80&w=600"
+              alt="Pizza"
+            />
+          </a>
+          <a
+            href="https://images.unsplash.com/photo-1571997478779-2ad545088894?q=80&w=1000"
+            class="glightbox gallery-item"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1571997478779-2ad545088894?q=80&w=600"
+              alt="Interior"
+            />
+          </a>
+          <a
+            href="https://images.unsplash.com/photo-1595708684082-a173bb3a06c5?q=80&w=1000"
+            class="glightbox gallery-item"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1595708684082-a173bb3a06c5?q=80&w=600"
+              alt="Ingredients"
+            />
+          </a>
+          <a
+            href="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1000"
+            class="glightbox gallery-item"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=600"
+              alt="Dining"
+            />
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="reviews" class="section-padding">
+      <div class="container">
+        <div class="section-header text-center" data-aos="fade-up">
+          <span class="eyebrow">Testimonials</span>
+          <h2>What People Say</h2>
+        </div>
+
+        <div class="swiper review-swiper" data-aos="fade-up">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>
+                  "Hands down the best pizza I've had outside of Italy. The
+                  crust is to die for."
+                </p>
+                <div class="reviewer">
+                  <strong>Marco Rossi</strong>
+                  <span>Food Critic</span>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>
+                  "The atmosphere is incredible, dark and moody. Perfect for
+                  date night."
+                </p>
+                <div class="reviewer">
+                  <strong>Sarah Jenkins</strong>
+                  <span>Local Guide</span>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>
+                  "Quick delivery and the pizza was still piping hot. The spicy
+                  honey is a game changer."
+                </p>
+                <div class="reviewer">
+                  <strong>Tom Baker</strong>
+                  <span>Verified Buyer</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="location" class="section-padding bg-darker">
+      <div class="container">
+        <div class="grid-2">
+          <div class="location-info" data-aos="fade-right">
+            <h2>Visit Us</h2>
+            <p class="mb-4">123 Culinary Avenue, Food District, NY 10012</p>
+
+            <ul class="contact-list">
+              <li><i class="fa-solid fa-phone"></i> +1 (555) 123-4567</li>
+              <li><i class="fa-solid fa-envelope"></i> ciao@fornopizza.com</li>
+              <li>
+                <i class="fa-regular fa-clock"></i> Mon-Sun: 11:00 AM - 11:00 PM
+              </li>
+            </ul>
+
+            <div class="map-container">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.9663095343008!2d-74.00425878428698!3d40.74076684379132!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259bf5c1654f3%3A0xc80f8906e6bd87b1!2sHigh%20Line!5e0!3m2!1sen!2sus!4v1628840042765!5m2!1sen!2sus"
+                width="100%"
+                height="250"
+                style="border: 0"
+                allowfullscreen=""
+                loading="lazy"
+              ></iframe>
+            </div>
+          </div>
+
+          <div class="reservation-form-wrapper" data-aos="fade-left">
+            <h3>Reserve a Table</h3>
+            <form id="reservationForm">
+              <div class="form-group">
+                <label>Name</label>
+                <input type="text" id="resName" required />
+              </div>
+              <div class="form-group">
+                <label>Phone</label>
+                <input type="tel" id="resPhone" required />
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label>Date</label>
+                  <input type="date" id="resDate" required />
+                </div>
+                <div class="form-group">
+                  <label>Time</label>
+                  <input type="time" id="resTime" required />
+                </div>
+              </div>
+              <div class="form-group">
+                <label>Guests</label>
+                <select id="resGuests">
+                  <option value="2">2 People</option>
+                  <option value="3">3 People</option>
+                  <option value="4">4 People</option>
+                  <option value="5+">5+ People</option>
+                </select>
+              </div>
+              <button type="submit" class="btn btn-primary btn-block">
+                Confirm Request
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container footer-content">
+        <div class="footer-brand">
+          <h3>Fornō.</h3>
+          <p>Wood-fired perfection since 2012.</p>
+          <div class="socials">
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <a href="#menu">Menu</a>
+          <a href="#story">Our Story</a>
+          <a href="#location">Careers</a>
+          <a href="#">Privacy Policy</a>
+        </div>
+        <div class="footer-newsletter">
+          <h4>Newsletter</h4>
+          <p>Subscribe for secret menu items.</p>
+          <form id="newsletterForm">
+            <input type="email" placeholder="Your email" required />
+            <button type="submit">
+              <i class="fa-solid fa-paper-plane"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 Fornō Pizza. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <div id="toast" class="toast">Action Successful!</div>
+
+    <button id="backToTop"><i class="fa-solid fa-arrow-up"></i></button>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
